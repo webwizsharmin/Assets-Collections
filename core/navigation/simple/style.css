@@ -1,0 +1,67 @@
+:root {
+  /* Navigation Colors */
+  --nav-bg-color: #333;
+  --nav-link-color: #fff;
+  --nav-hover-bg: #555;
+
+  /* Navigation Spacing */
+  --nav-padding: 1rem;
+  --nav-item-gap: 2rem;
+  /* --nav-item-margin: 2rem; */
+
+  /* Navigation-Sizing */
+  --nav-logo-Size: 2rem;
+  --nav-item-size: 1.3rem;
+  --nav-logo-width: 700;
+  --nav-item-width: 500;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: var(--nav-link-color);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--nav-padding);
+  background-color: var(--nav-bg-color);
+}
+
+.site-logo {
+  font-size: var(--nav-logo-Size);
+  font-weight: var(--nav-logo-width);
+  /* margin-left: var(--nav-item-margin); */
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  /* margin-right: var(--nav-item-margin); */
+  gap: var(--nav-item-gap);
+  list-style: none;
+}
+
+/* .navbar .nav-items {
+  list-style: none;
+  margin-left: var(--nav-item-margin);
+} */
+
+.nav-links a {
+  font-size: var(--nav-item-size);
+  font-weight: var(--nav-item-width);
+  padding: 0.5rem 1rem;
+}
+
+.nav-links a:hover {
+  background-color: var(--nav-hover-bg);
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
