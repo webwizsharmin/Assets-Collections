@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --content \"./**/*.{html,js,ts,jsx,tsx}\"",
+    "watch": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch --content \"./**/*.{html,js,ts,jsx,tsx}\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
