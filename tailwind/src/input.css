@@ -1,5 +1,5 @@
 @import "tailwindcss";
 
 .nav-links {
-  @apply block px-4  text-black rounded  hover:text-gray-600  font-semibold capitalize;
+  @apply block px-4  text-black rounded  hover:text-gray-600 font-semibold capitalize;
 }
